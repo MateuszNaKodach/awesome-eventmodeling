@@ -97,6 +97,9 @@ Whiteboards and everything else with can help you lead Event Modeling workshop.
 - [Cratis Screenplay](https://github.com/Cratis/Screenplay) - Text-based language for event models (commands, events, read models and Given/When/Then specifications) in `.play` files
   - [VS Code extension](https://marketplace.visualstudio.com/items?itemName=cratis.screenplay) - Renders the model as an event-model board
   - [Cratis Studio (beta)](https://cratis.studio) - Collaborative event-modeling platform
+- [Giraflow](https://giraflow.dev/) - Event models as a JSON file next to your code, shown live as a timeline while you or an AI edit it
+  - [GitHub](https://github.com/SBortz/giraflow) - Open source (MIT), runs locally
+  - [Browser version](https://giraflow.dev/app) - Opens a model from a folder on your computer
 
 ## 🧑🏻‍💻 Code examples
 
